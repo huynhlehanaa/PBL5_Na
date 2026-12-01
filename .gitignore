@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+weights/
+server_pc/weights/transformerocr.pth
+server_pc/pipeline/preprocess1.py
+server_pc/pipeline/ocr1.py
+server_pc/pipeline/layout1.py
+server_pc/pipeline/export_word1.py
+/server_pc/weights
+server_pc/weights/transformerocr.pth
+*.pth
+server_pc/templates/index1.html
+# Archives
+*.zip
+*.rar
+*.7z
+# Local environment and secrets
+.env
+.env.*
